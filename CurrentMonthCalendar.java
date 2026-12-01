@@ -15,11 +15,9 @@ public class CurrentMonthCalendar {
         calendar.set(GregorianCalendar.DAY_OF_MONTH, 1);
         int startDay = calendar.get(GregorianCalendar.DAY_OF_WEEK);
 
-        // Get total number of days in the month
         int totalDays = calendar.getActualMaximum(
                 GregorianCalendar.DAY_OF_MONTH);
 
-        // Display month and year
         String[] months = {
             "January", "February", "March", "April",
             "May", "June", "July", "August",
