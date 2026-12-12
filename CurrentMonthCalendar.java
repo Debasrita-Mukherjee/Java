@@ -11,7 +11,6 @@ public class CurrentMonthCalendar {
         int year = calendar.get(GregorianCalendar.YEAR);
         int today = calendar.get(GregorianCalendar.DATE);
 
-        // Get the first day of the month
         calendar.set(GregorianCalendar.DAY_OF_MONTH, 1);
         int startDay = calendar.get(GregorianCalendar.DAY_OF_WEEK);
 
