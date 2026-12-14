@@ -6,7 +6,6 @@ public class CurrentMonthCalendar {
 
         GregorianCalendar calendar = new GregorianCalendar();
 
-        // Get current month, year and date
         int month = calendar.get(GregorianCalendar.MONTH);
         int year = calendar.get(GregorianCalendar.YEAR);
         int today = calendar.get(GregorianCalendar.DATE);
