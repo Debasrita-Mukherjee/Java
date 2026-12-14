@@ -26,7 +26,7 @@ public class CurrentMonthCalendar {
         System.out.println("---------------------------------------------");
         System.out.println(" Sun  Mon  Tue  Wed  Thu  Fri  Sat");
 
-        // Print spaces before the first day
+
         for (int i = 1; i < startDay; i++) {
             System.out.print("     ");
         }
