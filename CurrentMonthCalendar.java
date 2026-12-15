@@ -31,7 +31,7 @@ public class CurrentMonthCalendar {
             System.out.print("     ");
         }
 
-        // Print all dates
+  
         for (int day = 1; day <= totalDays; day++) {
 
             if (day == today) {
