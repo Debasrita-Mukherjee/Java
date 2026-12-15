@@ -40,7 +40,6 @@ public class CurrentMonthCalendar {
                 System.out.printf("%3d  ", day);
             }
 
-            // Move to the next line after Saturday
             if ((day + startDay - 1) % 7 == 0) {
                 System.out.println();
             }
