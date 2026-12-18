@@ -5,7 +5,7 @@ public class StudentMarks {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         try {
-            System.out.print("Enter number of students: ");
+            System.out.print("Enter Number of students: ");
             int n = sc.nextInt();
             sc.nextLine(); 
 
