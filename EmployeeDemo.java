@@ -30,7 +30,7 @@ class Employee {
         System.out.println("Name: " + name);
         System.out.println("Salary: " + salary);
         System.out.println("Designation: " + designation);
-        System.out.println("-------------------------");
+        System.out.println("------------------------");
     }
 }
 
