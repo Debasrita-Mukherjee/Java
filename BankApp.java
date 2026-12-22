@@ -10,7 +10,7 @@ class BankAccount {
         if (amount <= balance)
             balance -= amount;
         else
-            System.out.println("Insufficient balance");
+            System.out.println("Insufficient balance !");
     }
     void display() {
         System.out.println("Balance: " + balance);
