@@ -21,7 +21,7 @@ public class BankApp {
         Scanner sc = new Scanner(System.in);
         BankAccount acc = new BankAccount();
 
-        System.out.print("Enter deposit amount: ");
+        System.out.print("Enter exact deposit amount: ");
         double d = sc.nextDouble();
         acc.deposit(d);
 
